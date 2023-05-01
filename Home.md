@@ -2,6 +2,6 @@ This repository continues development and support of gtk 2.x series, which is EO
 
 ## The Development Goals
 
-* Full gtk 2.24 ABI compatibility.
+* [Full gtk 2.24 ABI compatibility.](ABI-compatibility)
 * Correct DPI scaling and support for HiDPI displays.
 * Incorporate various patches and improvements scattered over the Internet.
