@@ -66,6 +66,6 @@ gdouble gdk_screen_get_resolution_for_wysiwyg_representation (GdkScreen *screen)
 
 TODO: document me!
 
-## Для пльзоателя
+## Для пользователя
 
 TODO: document me!
