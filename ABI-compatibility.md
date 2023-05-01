@@ -2,7 +2,7 @@ The ABI had not remained completely constant throughout the original 2.0-2.24 re
 
 On the other hand, everything located in the header files technically **is** the public API. Any ABI conventions (such as compiled-in struct sizes and field offsets) generated as a result of compilation with those headers thus should be considered correct.
 
-The goal of this fork is providing support for new features and fixing bugs **while keeping the compatibility with the existing applications** (both in the source and binary form) as much as possible. For this reason, we adhere to the following guarantees on the ABI compatibility:
+The goal of this fork is providing new features and fixing bugs **while keeping the compatibility with the existing applications** (both in the source and binary form) as much as possible. For this reason, we adhere to the following guarantees on the ABI compatibility:
 
 * All the struct sizes and field offsets (both declared as public and private) existing in v2.24 remain the same forever.
 * *Some* of the fields marked as private may be used in another way in the future releases. These changes should not affect any applications that use only the documented API.
