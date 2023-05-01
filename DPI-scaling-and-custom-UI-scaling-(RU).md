@@ -62,6 +62,8 @@ gdouble gdk_screen_get_resolution_for_wysiwyg_representation (GdkScreen *screen)
 
 Для обеспечения абсолютной теоретической корректноктности кода следует заменить вызовы `gtk_icon_size_lookup()` на вызовы `gtk_icon_size_lookup_for_settings()`, передавая туда GtkSettings от требуемого gdkScreen.
 
+Если приложение использует иконки с размерами, полученными в обход указанных функций, оно должно перемасштабировать их самостоятельно при помощи вызова `gdk_screen_apply_ui_scale_for_int()` с параметром `scale_type` равным `GDK_UI_SCALE_ICONS`.
+
 **Размеры , определяемые темой оформления**
 
 TODO: document me!
