@@ -6,4 +6,4 @@ The goal of this fork is providing support for new features and fixing bugs **wh
 
 * All the struct sizes and field offsets (both declared as public and private) existing in v2.24 remain the same forever.
 * *Some* of the fields marked as private may be used in another way in the future releases. These changes should not affect any applications that use only the documented API.
-* New boolean variable `gtk-strict-abi-conformance` added to the toolkit settings. When set, it switches the toolkit to the strict conformance mode, which cancels the changes in the layout of the private fields mentioned in the previous paragraph. In this mode, the toolkit uses an alternative way to access newly added private data, so it runs slowly, but mimics gtk v2.24 as much as possible.
+* New boolean variable `gtk-strict-abi-conformance` added to the toolkit settings. When set, it switches the toolkit to the strict conformance mode, which cancels the changes in the layout of the private fields mentioned in the previous paragraph. In this mode, the toolkit uses an alternative way to access newly added private data, so it runs slower, but mimics gtk v2.24 as much as possible.
